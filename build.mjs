@@ -127,7 +127,8 @@ const resume =
   skills.map(([k, v]) => `<h3>${k}</h3>${tags(v)}`).join("");
 page(
   "Home",
-  `<div class="hero"><div class="wrap intro"><div>
+  `${p.underConstruction ? '<aside class="notice"><div class="wrap"><strong>Under Construction</strong> I’m still building this website. Some sections are incomplete and may change.</div></aside>' : ""}
+<div class="hero"><div class="wrap intro"><div>
 <h1>Hi, I’m <em>${p.name}</em>.</h1><p>${p.intro.replace("National Taiwan University", "<strong>National Taiwan University</strong>")}</p>
 <div class="actions">${download}${social()}</div></div>
 <img class="portrait" src="${p.photo}" alt="${esc(p.alt)}"></div></div>
@@ -243,8 +244,7 @@ const gallery = life.photos
   .join("");
 page(
   "Personal",
-  `${life.underConstruction ? '<aside class="notice"><strong>Under construction</strong> I’m still building this page. More photos, stories, and journal entries will follow.</aside>' : ""}
-<div class="journal"><small>Personal / About me beyond CS</small><h1>Life beyond CS</h1><p>${life.about}</p></div>
+  `<div class="journal"><small>Personal / About me beyond CS</small><h1>Life beyond CS</h1><p>${life.about}</p></div>
 ${heading("Journal & reflections")}${
     posts
       .sort((a, b) => b.date.localeCompare(a.date))

@@ -630,11 +630,15 @@ figure img {
 .cards a:hover h2 { color: var(--blue); }
 
 .notice {
-  border-left: 3px solid var(--blue);
-  padding: 4px 16px;
-  margin-bottom: 28px;
+  background: var(--ink);
+  color: var(--bg);
+  padding: 12px 0;
+  font-size: 15px;
 }
 .notice strong {
-  display: block;
-  color: var(--blue);
+  color: inherit;
+  margin-right: 10px;
+}
+@media (max-width: 620px) {
+  .notice strong { display: block; }
 }

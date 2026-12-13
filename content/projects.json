@@ -1,0 +1,27 @@
+[
+  {
+    "slug": "chess",
+    "title": "Chinese Dark Chess AI",
+    "description": "Exploring how an AI player can choose moves when some pieces are hidden.",
+    "image": "/chess.svg",
+    "alt": "Illustration of two Chinese chess pieces on a wooden board",
+    "stack": []
+  },
+  {
+    "slug": "omoide",
+    "title": "Omoide / LifeFrame",
+    "description": "Project overview coming soon.",
+    "image": "/omoide.svg",
+    "alt": "Concept illustration of a landscape in a photo frame",
+    "stack": []
+  },
+  {
+    "slug": "basketball",
+    "title": "Natural Language Retrieval for Basketball Data",
+    "description": "Undergraduate research on finding and querying basketball data using everyday language.",
+    "status": "Ongoing",
+    "image": "/ball.svg",
+    "alt": "Illustration of a basketball on a blue court",
+    "stack": []
+  }
+]

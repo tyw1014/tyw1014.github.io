@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240">
+<defs><pattern id="a" width="92" height="92" patternUnits="userSpaceOnUse"><path fill="#dfb483" stroke="#936039" stroke-width="3" d="M0 0h92v92H0z"/></pattern>
+<g id="b"><circle cy="8" r="53" fill="#80522d"/><circle r="53" fill="#ffe1ab"/><circle r="46" fill="none" stroke="currentColor" stroke-width="3"/></g></defs>
+<g transform="rotate(-20 240 120)"><path fill="url(#a)" d="M-100-100h800v500h-800z"/>
+<g transform="translate(184 92)" color="#253448"><use href="#b"/><path d="M-28-18H28M0-28V28M-22-7H22V12H-22ZM-22 2H22M-28 20H28" stroke="currentColor" stroke-width="5" fill="none"/></g>
+<g transform="translate(308 162)" color="#bb4334"><use href="#b"/><path stroke="currentColor" stroke-width="5" d="M-28-18H28M0-28V28M-22-7H22V12H-22ZM-22 2H22M-28 20H28" fill="none"/></g></g></svg>

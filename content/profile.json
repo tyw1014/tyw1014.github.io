@@ -1,0 +1,53 @@
+{
+  "url": "https://tyw1014.github.io",
+  "name": "tyw1014",
+  "photo": "/avatar.svg",
+  "alt": "Profile placeholder illustration of a student looking out over mountains",
+  "intro": "I’m a computer science undergraduate at National Taiwan University. My interests include information retrieval, natural language processing, and sports analytics.",
+  "links": {
+    "GitHub": "https://github.com/tyw1014",
+    "LinkedIn": "",
+    "Email": ""
+  },
+  "education": {
+    "organization": "National Taiwan University",
+    "position": "B.S. in Computer Science and Information Engineering",
+    "period": "Expected graduation in 2028"
+  },
+  "experience": [
+    {
+      "position": "Research Intern",
+      "organization": "Institute of Information Science, Academia Sinica",
+      "icon": "landmark"
+    },
+    {
+      "position": "Teaching Assistant",
+      "organization": "National Taiwan University",
+      "description": "Data Structures",
+      "icon": "graduation-cap"
+    }
+  ],
+  "skills": {
+    "Programming languages": [],
+    "Frameworks and libraries": [],
+    "Developer tools": [],
+    "Spoken languages": []
+  },
+  "updates": [
+    {
+      "label": "Research",
+      "title": "Natural language search for basketball data",
+      "url": "/projects/basketball/"
+    },
+    {
+      "label": "Teaching",
+      "title": "Teaching assistant for Data Structures at NTU",
+      "url": "/experience/"
+    },
+    {
+      "label": "Internship",
+      "title": "Research intern at Academia Sinica",
+      "url": "/research/"
+    }
+  ]
+}

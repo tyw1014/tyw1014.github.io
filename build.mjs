@@ -243,7 +243,8 @@ const gallery = life.photos
   .join("");
 page(
   "Personal",
-  `<div class="journal"><small>Personal / About me beyond CS</small><h1>Life beyond CS</h1><p>${life.about}</p></div>
+  `${life.underConstruction ? '<aside class="notice"><strong>Under construction</strong> I’m still building this page. More photos, stories, and journal entries will follow.</aside>' : ""}
+<div class="journal"><small>Personal / About me beyond CS</small><h1>Life beyond CS</h1><p>${life.about}</p></div>
 ${heading("Journal & reflections")}${
     posts
       .sort((a, b) => b.date.localeCompare(a.date))

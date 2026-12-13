@@ -628,3 +628,13 @@ figure img {
 
 .cards h2 { font-size: 18px; }
 .cards a:hover h2 { color: var(--blue); }
+
+.notice {
+  border-left: 3px solid var(--blue);
+  padding: 4px 16px;
+  margin-bottom: 28px;
+}
+.notice strong {
+  display: block;
+  color: var(--blue);
+}

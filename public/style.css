@@ -476,7 +476,7 @@ figure img {
     gap: 18px;
   }
 }
-@media (max-width: 820px) {
+@media (max-width: 960px) {
   #menu {
     display: block;
   }
@@ -626,8 +626,12 @@ figure img {
   }
 }
 
-.cards h2 { font-size: 18px; }
-.cards a:hover h2 { color: var(--blue); }
+.cards h2 {
+  font-size: 18px;
+}
+.cards a:hover h2 {
+  color: var(--blue);
+}
 
 .notice {
   background: var(--ink);
@@ -640,5 +644,60 @@ figure img {
   margin-right: 10px;
 }
 @media (max-width: 620px) {
-  .notice strong { display: block; }
+  .notice strong {
+    display: block;
+  }
+}
+
+.languages {
+  display: flex;
+  background: var(--wash);
+  border-radius: 7px;
+  padding: 3px;
+  white-space: nowrap;
+}
+.languages a {
+  font-size: 14px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 5px;
+  line-height: 22px;
+}
+.languages [aria-current] {
+  background: var(--blue);
+  color: var(--bg);
+}
+.journal-note {
+  color: var(--muted);
+  margin-top: -28px;
+  font-size: 15px;
+}
+html:lang(zh-TW) body {
+  font-family:
+    Inter, "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", sans-serif;
+  line-height: 1.8;
+}
+html:lang(zh-TW) :is(h1, h2, h3) {
+  letter-spacing: normal;
+  line-height: 1.4;
+}
+@media (max-width: 480px) {
+  header .bar {
+    width: 94%;
+    gap: 4px;
+  }
+  .brand {
+    font-size: 17px;
+    gap: 4px;
+  }
+  .brand img {
+    width: 30px;
+  }
+  .languages a {
+    padding: 5px 7px;
+  }
+  #theme,
+  #menu {
+    padding: 7px;
+  }
 }

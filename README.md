@@ -29,3 +29,9 @@ After review, set **Settings → Pages → Build and deployment → Source** to 
 - **public/** contains static files, including the placeholder avatar, project illustrations, favicon, style.css and theme.js. **build.mjs** contains shared templates, page generation, metadata, sitemap, robots, 404 and PDF generation. Only use trusted content. Markdown and several text fields permit HTML.
 
 Before launch, review the introduction and recent updates, replace the handle and avatar if desired, supply confirmed role dates, skills, project details and links, and check the generated CV. Personal writing, photographs, records, publications and milestones start empty.
+
+## Languages
+
+English pages keep their original URLs. Traditional Chinese pages use /zh-tw/ and the zh-TW language tag. The EN and 中文 links switch between matching pages. Both languages use the same CV PDF.
+
+When editing English text, update the matching English key and Taiwanese Mandarin translation in `content/zh-TW.json`. Missing translations fall back to the original text. For translated project details, put `SLUG.zh-TW.md` beside `SLUG.md`. Journal entries retain their original language in both versions.
